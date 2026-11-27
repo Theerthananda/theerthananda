@@ -77,7 +77,6 @@ I enjoy learning by building complete projects, improving them over time, and st
 | Project | Description |
 |---------|-------------|
 | 🌐 **Portfolio Website** | Personal portfolio showcasing projects, certifications, and skills. |
-| 🏫 **EduSync ERP** | Professional College ERP System with role-based architecture. |
 | 📌 **Smart Leads Tracker** | Chrome Extension for saving and organizing website links. |
 | 🃏 **Blackjack Game** | Browser-based Blackjack game built with Vanilla JavaScript. |
 
